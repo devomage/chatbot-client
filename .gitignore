@@ -34,3 +34,9 @@ Thumbs.db
 
 # IDE
 .idea
+
+# Project vault metadata
+.project.json
+
+# Cursor
+.cursor/
