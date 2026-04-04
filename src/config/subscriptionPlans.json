@@ -1,0 +1,43 @@
+{
+  "premiumPercentage": 10,
+  "defaultPlanId": "free",
+  "plans": [
+    {
+      "id": "payg",
+      "name": "Pay as you go",
+      "description": "Our smartest model & more",
+      "priceLabel": "Pay as you go",
+      "features": [
+        "Choose from a selection of models",
+        "Wallet with initial deposit (min $10)",
+        "Pin conversations and pay storage",
+        "Pay per response plus premium"
+      ],
+      "showAddButton": true,
+      "defaultModelId": "gpt-5.1-chat-latest",
+      "conversationPurgeDays": null,
+      "modelSelection": true,
+      "walletMinDepositDollars": 10,
+      "canPinConversations": true,
+      "perResponseFee": true
+    },
+    {
+      "id": "free",
+      "name": "Free",
+      "description": "Great for everyday tasks",
+      "priceLabel": "$0",
+      "features": [
+        "Simple explanations and short chats",
+        "Default model: GPT-5 Mini",
+        "Conversations purged after 2 weeks"
+      ],
+      "showAddButton": false,
+      "defaultModelId": "gpt-5-mini",
+      "conversationPurgeDays": 14,
+      "modelSelection": false,
+      "walletMinDepositDollars": null,
+      "canPinConversations": false,
+      "perResponseFee": false
+    }
+  ]
+}

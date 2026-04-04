@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "status": 200,
+  "data": {
+    "success": true,
+    "access_token": "eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6InNoYXduLnRvbW92aWNrQGhvdG1haWwuY29tIiwiYmFubmVkIjpmYWxzZSwic3ViIjoiZDVmMTUzOTYtNjk1Zi00ZmMzLWJkNDMtZDc1ODNiMzRkZjYwIiwiaWF0IjoxNzcxNDc0Njk0LCJleHAiOjE3NzIwNzk0OTR9.eBd5A4VtyKtaTPnV1_R1G233T_n3AMFA5oy2as1sTmk",
+    "expires_in": "7d",
+    "user": {
+      "id": "d5f15396-695f-4fc3-bd43-d7583b34df60",
+      "email": "shawn.tomovick@hotmail.com",
+      "banned": false
+    },
+    "google": {
+      "id": "108088455292586706858",
+      "email": "shawn.tomovick@hotmail.com",
+      "email_verified": true,
+      "name": "Shawn Tomovick",
+      "picture": "https://lh3.googleusercontent.com/a/ACg8ocKLWLgE_AdNyyS6qpRRsHLlYRE679UPgrwKhrNSK-x7pxLoJQ=s96-c",
+      "given_name": "Shawn",
+      "family_name": "Tomovick"
+    },
+    "conversationList": [
+      {
+        "id": "cf14cae3-25f8-4307-8cf8-f0353ebd356b",
+        "user_id": "d5f15396-695f-4fc3-bd43-d7583b34df60",
+        "title": null,
+        "created_at": "2026-02-19T04:06:17.539Z",
+        "updated_at": "2026-02-19T04:06:17.539Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "ok": true,
+  "status": 200,
+  "data": {
+    "success": true,
+    "user_input": "tell me about chicago",
+    "conversationId": "268ef01d-f3af-4f8b-9888-da8d5838b24d",
+    "isNewConversation": true,
+    "conversation": {
+      "id": "268ef01d-f3af-4f8b-9888-da8d5838b24d",
+      "user_id": "d5f15396-695f-4fc3-bd43-d7583b34df60",
+      "title": "tell me about chicago",
+      "created_at": "2026-02-19T03:38:39.927Z",
+      "updated_at": "2026-02-19T03:38:39.927Z"
+    },
+    "user_message": {
+      "id": "989c3852-256c-4ac4-bf71-15d85903f2ad",
+      "conversation_id": "268ef01d-f3af-4f8b-9888-da8d5838b24d",
+      "role": "user",
+      "content": "tell me about chicago",
+      "created_at": "2026-02-19T03:38:39.929Z"
+    }
+  }
+}

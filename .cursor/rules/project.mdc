@@ -1,0 +1,12 @@
+---
+description: Vite + React + MUI project conventions
+globs: 
+alwaysApply: false
+---
+
+# Chatbot Client
+
+- **Stack:** Vite, React 18, TypeScript, MUI (Material UI).
+- **Styling:** Prefer MUI `sx` and theme; use Emotion only when needed.
+- **Code style:** Follow existing patterns; use functional components and hooks.
+- **Paths:** Use `@/` alias for `src/` if configured; otherwise relative from `src/`.

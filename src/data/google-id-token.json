@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "access_token": "eyJhbGciOiJIUzI1NiJ9.eyJlbWFpbCI6InNoYXduLnRvbW92aWNrQGhvdG1haWwuY29tIiwiYmFubmVkIjpmYWxzZSwic3ViIjoiZDVmMTUzOTYtNjk1Zi00ZmMzLWJkNDMtZDc1ODNiMzRkZjYwIiwiaWF0IjoxNzcxMzE0MTIyLCJleHAiOjE3NzE5MTg5MjJ9.Jm3sNWCarPkzx197giHJas6HKagSdXwDVJFP3vzKYmU",
+  "expires_in": "7d",
+  "user": {
+    "id": "d5f15396-695f-4fc3-bd43-d7583b34df60",
+    "email": "shawn.tomovick@hotmail.com",
+    "banned": false
+  },
+  "google": {
+    "id": "108088455292586706858",
+    "email": "shawn.tomovick@hotmail.com",
+    "name": "Shawn Tomovick",
+    "picture": "https://lh3.googleusercontent.com/a/ACg8ocKLWLgE_AdNyyS6qpRRsHLlYRE679UPgrwKhrNSK-x7pxLoJQ=s96-c"
+  },
+  "conversationList": []
+}

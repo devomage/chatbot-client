@@ -1,0 +1,74 @@
+[
+  {
+    "id": "gpt-5.1-chat-latest",
+    "name": "GPT-5.1 Chat (Latest)",
+    "contextWindow": "128K",
+    "contextWindowTokens": 128000,
+    "outputTokenMax": "16K",
+    "outputTokenMaxValue": 16384,
+    "inputCostPerMillion": 1.25,
+    "cachedInputCostPerMillion": 0.13,
+    "outputCostPerMillion": 10,
+    "avgResponseTime": "5-10 sec",
+    "avgResponseTimeSeconds": {
+      "min": 5,
+      "max": 10
+    },
+    "category": "balanced-reasoning",
+    "description": "Current default GPT-5 model powering ChatGPT with balanced latency and intelligence"
+  },
+  {
+    "id": "gpt-5-mini",
+    "name": "GPT-5 Mini",
+    "contextWindow": "400K",
+    "contextWindowTokens": 400000,
+    "outputTokenMax": "128K",
+    "outputTokenMaxValue": 128000,
+    "inputCostPerMillion": 0.25,
+    "cachedInputCostPerMillion": 0.03,
+    "outputCostPerMillion": 2,
+    "avgResponseTime": "4-8 sec",
+    "avgResponseTimeSeconds": {
+      "min": 4,
+      "max": 8
+    },
+    "category": "balanced-reasoning",
+    "description": "Fast and capable reasoning model with high token throughput"
+  },
+  {
+    "id": "gpt-5-nano",
+    "name": "GPT-5 Nano",
+    "contextWindow": "400K",
+    "contextWindowTokens": 400000,
+    "outputTokenMax": "128K",
+    "outputTokenMaxValue": 128000,
+    "inputCostPerMillion": 0.05,
+    "cachedInputCostPerMillion": 0.01,
+    "outputCostPerMillion": 0.4,
+    "avgResponseTime": "1.5-3 sec",
+    "avgResponseTimeSeconds": {
+      "min": 1.5,
+      "max": 3
+    },
+    "category": "low-latency",
+    "description": "Fastest and most cost-efficient GPT-5 variant for everyday tasks"
+  },
+  {
+    "id": "gpt-4o-mini",
+    "name": "GPT-4o mini",
+    "contextWindow": "128K",
+    "contextWindowTokens": 128000,
+    "outputTokenMax": "16K",
+    "outputTokenMaxValue": 16384,
+    "inputCostPerMillion": 0.15,
+    "cachedInputCostPerMillion": 0.08,
+    "outputCostPerMillion": 0.6,
+    "avgResponseTime": "2-4 sec",
+    "avgResponseTimeSeconds": {
+      "min": 2,
+      "max": 4
+    },
+    "category": "low-latency",
+    "description": "Fast, affordable small model for focused tasks"
+  }
+]
